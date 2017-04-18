@@ -40,12 +40,22 @@ _Usage_
 
     set foo = 99
 
+_**print**_ - prints the unique value of a field
+
+_Usage_
+
+    print foo
+
 ------------**BLOCKS**------------
 
-_**execute**_ - Defines an execute block to be executed on a thread each X miliseconds.
+_**execute**_ - defines an execute block to be executed on a thread each X miliseconds.
 
 _Usage_
 
     exec fooblock 1500 { set foo 99 }
 
-_**stop**_
+_**stop**_ - stops the execution of a block thread
+
+_Usage_
+
+    stop fooblock
